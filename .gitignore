@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Data files
+/raw/
+*.parquet
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# dbt and Airflow output
+target/
+dbt_packages/
+logs/
